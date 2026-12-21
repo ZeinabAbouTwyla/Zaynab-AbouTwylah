@@ -190,6 +190,19 @@ body.inner .reveal.visible, body.home .reveal.visible { transform: translateY(0)
 .feat__sub { font-weight: 600; color: #fff; } .feat__desc { color: var(--text-secondary); line-height: 1.65; font-size: 15px; }
 .feat__go { margin-top: 12px; font-weight: 700; color: var(--accent-pink); }
 .home-feat__all { display: inline-block; margin-top: 26px; font-weight: 700; color: var(--accent-pink); }
+
+/* Featured cards rotate (js/featured.js): the screenshot cross-fades in the same
+   box, and the text block keeps one fixed height so the grid never jumps. */
+.feat__img { position: relative; aspect-ratio: 1800/1240; overflow: hidden; }
+.feat__img .feat__img-el { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; opacity: 0; transition: opacity .9s ease, transform .5s ease; }
+.feat__img .feat__img-el.is-on { opacity: 1; }
+.feat.no-fade .feat__img .feat__img-el { transition: none; }
+.feat__sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.feat__desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; min-height: calc(4 * 1.65em); }
+@media (max-width: 760px) { .feat__desc { -webkit-line-clamp: 6; min-height: calc(6 * 1.65em); } }
+.feat__latest { position: absolute; z-index: 2; top: 14px; left: 14px; padding: 5px 13px; border-radius: var(--radius-pill); font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: .3px; color: #fff; background: #4158D0; box-shadow: 0 8px 20px rgba(65,88,208,.45); }
+[dir="rtl"] .feat__latest { left: auto; right: 14px; }
+@media (prefers-reduced-motion: reduce) { .feat__img .feat__img-el { transition: none; } }
 @media (max-width: 760px) { .home-feat { padding: 20px 20px 50px; } .home-feat__grid { grid-template-columns: 1fr; } }
 .pd__shots.card, .pd__shots { padding: 0; }
 .pd__shots .gal { background: rgba(0,0,0,.28); padding: 22px 22px 18px; }
