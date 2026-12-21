@@ -240,3 +240,12 @@ body.home .foot{display:block;padding:70px 20px 34px}
  [dir="rtl"] .tour__arrow{transform:scaleX(-1) rotate(100deg)}
  .tour__item:first-child::before{left:-18px}.tour__item:last-child::before{right:-18px}
 }
+
+/* ---- Hero project cards: their own screenshots, cross-fading (js/heroshots.js) ----
+   .proj__stack keeps the exact box the single <img> had (same aspect ratio),
+   so the card never changes size or position when the picture changes. */
+.proj__stack{position:relative;display:block;width:100%;aspect-ratio:1800/1240;overflow:hidden}
+.proj__stack .proj__img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;display:block;opacity:0;transition:opacity .9s ease}
+.proj__stack .proj__img.is-on{opacity:1}
+@media (prefers-reduced-motion:reduce){.proj__stack .proj__img{transition:none}}
+.proj__stack.no-fade .proj__img{transition:none}
