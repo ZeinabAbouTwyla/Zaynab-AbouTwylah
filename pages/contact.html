@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Zaynab.dev</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon/favicon-512.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/variables.css" />
@@ -80,9 +84,6 @@
       <!-- Form -->
       <div class="card reveal">
         <form class="contact-form" id="contact-form">
-          <!-- Web3Forms: paste the access key in the value below. Leave empty to keep the "open my email app" fallback. -->
-          <input type="hidden" name="access_key" id="access_key" value="5e56ede5-a3e1-43c7-bd8a-206e4b929210" />
-          <input type="checkbox" name="botcheck" id="botcheck" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true" />
           <div class="form-group">
             <label for="name">Name</label>
             <input type="text" id="name" name="name" placeholder="Your name" required />
@@ -100,9 +101,9 @@
             <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
           </div>
           <button type="submit" class="btn btn--primary" style="width:100%;margin-top:6px;">
-            Open in my email app
+            Send on WhatsApp
           </button>
-          <p class="contact-form__note" id="form-note" aria-live="polite">This opens your email app with the message ready. Press Send there.</p>
+          <p class="contact-form__note" id="form-note" aria-live="polite">This opens WhatsApp with your message ready. Press send there.</p>
         </form>
       </div>
 

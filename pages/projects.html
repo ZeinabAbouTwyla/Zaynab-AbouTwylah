@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Zaynab AbouTwylah</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon/favicon-512.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/variables.css" />
@@ -36,7 +40,7 @@
     <h1 class="page__title">My <span class="hl">projects</span></h1>
     <p class="page__sub">Filter by type, then flip through each project on a laptop and on a phone, open its details, or visit the live site.</p>
     <div class="pfilter" role="group" aria-label="Project types">
-      <button class="pfilter__b is-on" data-f="all">All <i>22</i></button><button class="pfilter__b" data-f="landing">Landing pages <i>13</i></button><button class="pfilter__b" data-f="shop">Shops & e-commerce <i>6</i></button><button class="pfilter__b" data-f="food">Food & cafés <i>4</i></button><button class="pfilter__b" data-f="learn">Courses & education <i>4</i></button><button class="pfilter__b" data-f="biz">Business & services <i>5</i></button><button class="pfilter__b" data-f="personal">Portfolios & personal <i>3</i></button>
+      <button class="pfilter__b is-on" data-f="all">All <i>30</i></button><button class="pfilter__b" data-f="landing">Landing pages <i>16</i></button><button class="pfilter__b" data-f="shop">Shops & e-commerce <i>10</i></button><button class="pfilter__b" data-f="food">Food & cafés <i>8</i></button><button class="pfilter__b" data-f="learn">Courses & education <i>4</i></button><button class="pfilter__b" data-f="biz">Business & services <i>6</i></button><button class="pfilter__b" data-f="personal">Portfolios & personal <i>4</i></button>
     </div>
     <p class="pfilter__empty" hidden>No projects in this type yet.</p>
     <div class="projs">
@@ -53,6 +57,21 @@
           <p class="proj-card__desc">Satr is a programming-courses website in Arabic and English. A learner picks one of five tracks, opens its courses and lessons, and can try code straight away in a built-in playground without installing anything.</p>
           <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-satr.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Satr/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
+      <article class="card proj-card" data-cats="food" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/rewaq-1-desk.jpg" alt="Rewaq Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/rewaq-1-mob.jpg" alt="Rewaq Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Menu"><img class="gal__img gal__img--desk" src="../assets/projects/shots/rewaq-2-desk.jpg" alt="Rewaq Menu on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/rewaq-2-mob.jpg" alt="Rewaq Menu on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Desserts"><img class="gal__img gal__img--desk" src="../assets/projects/shots/rewaq-3-desk.jpg" alt="Rewaq Desserts on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/rewaq-3-mob.jpg" alt="Rewaq Desserts on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Menu"></button><button class="gal__dot" aria-label="Desserts"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Rewaq</span></h2>
+          <p class="proj-card__sub">Café menu page</p>
+          <p class="proj-card__desc">A digital menu for a small Assiut café: four sections and sixteen items with prices in Egyptian pounds, a short story about the place, and the address and opening hours, in Arabic from right to left.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-rewaq.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/rewaq-cafe-menu/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
       <article class="card proj-card" data-cats="landing shop" data-fx data-gallery data-device="desk">
@@ -115,6 +134,21 @@
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-manhal.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Manhal/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
+      <article class="card proj-card" data-cats="food shop" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/loqma-1-desk.jpg" alt="Loqma Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/loqma-1-mob.jpg" alt="Loqma Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Bestsellers"><img class="gal__img gal__img--desk" src="../assets/projects/shots/loqma-2-desk.jpg" alt="Loqma Bestsellers on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/loqma-2-mob.jpg" alt="Loqma Bestsellers on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Box builder"><img class="gal__img gal__img--desk" src="../assets/projects/shots/loqma-3-desk.jpg" alt="Loqma Box builder on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/loqma-3-mob.jpg" alt="Loqma Box builder on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Bestsellers"></button><button class="gal__dot" aria-label="Box builder"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Loqma</span></h2>
+          <p class="proj-card__sub">Sweets shop with a WhatsApp box builder</p>
+          <p class="proj-card__desc">Loqma is a bakery site for a sweets shop in Assiut. Six sections hold eighteen items with photos and prices in Egyptian pounds, and a box builder lets a customer pick six or twelve pieces, watch the total change, and send the order on WhatsApp.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-loqma.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Loqma-site/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
       <article class="card proj-card" data-cats="shop" data-fx data-gallery data-device="desk">
         <div class="gal">
           <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
@@ -128,6 +162,21 @@
           <p class="proj-card__desc">A calm skincare store with a clear promise: plain ingredients, short routines and no exaggerated claims. Shoppers browse the collection, add products to a bag and follow a morning and evening routine.</p>
           <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-rayhan.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Rayhan/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
+      <article class="card proj-card" data-cats="landing biz" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/wamd-1-desk.jpg" alt="Wamd Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/wamd-1-mob.jpg" alt="Wamd Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Work"><img class="gal__img gal__img--desk" src="../assets/projects/shots/wamd-2-desk.jpg" alt="Wamd Work on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/wamd-2-mob.jpg" alt="Wamd Work on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Creators"><img class="gal__img gal__img--desk" src="../assets/projects/shots/wamd-3-desk.jpg" alt="Wamd Creators on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/wamd-3-mob.jpg" alt="Wamd Creators on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Work"></button><button class="gal__dot" aria-label="Creators"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Wamd</span></h2>
+          <p class="proj-card__sub">Content agency website</p>
+          <p class="proj-card__desc">Wamd is the site of a content agency in Cairo: a wall of client brands, a reel of work you can swipe through, the creators it works with, production stills, the services and a contact section, in Arabic and English.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-wamd.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/wamd-agency/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
       <article class="card proj-card" data-cats="personal" data-fx data-gallery data-device="desk">
@@ -175,6 +224,21 @@
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-fasli.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Fasli/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
+      <article class="card proj-card" data-cats="landing shop" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/tala-1-desk.jpg" alt="Tala Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/tala-1-mob.jpg" alt="Tala Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Products"><img class="gal__img gal__img--desk" src="../assets/projects/shots/tala-2-desk.jpg" alt="Tala Products on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/tala-2-mob.jpg" alt="Tala Products on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Highlights"><img class="gal__img gal__img--desk" src="../assets/projects/shots/tala-3-desk.jpg" alt="Tala Highlights on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/tala-3-mob.jpg" alt="Tala Highlights on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Products"></button><button class="gal__dot" aria-label="Highlights"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Tala</span></h2>
+          <p class="proj-card__sub">Leather bags landing page</p>
+          <p class="proj-card__desc">Tala is a landing page for a leather-bags brand: a season spotlight, product cards with a details window for the material and the size, a colour choice for each bag, and an order button that opens WhatsApp.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-tala.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/tala-bags-landing-page/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
       <article class="card proj-card" data-cats="landing food" data-fx data-gallery data-device="desk">
         <div class="gal">
           <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
@@ -218,6 +282,21 @@
           <p class="proj-card__desc">BlueSky Airways is a flight booking website built with Bootstrap and TypeScript. The home page puts a quick flight search, a weather widget, a calendar and the latest offers up front, and a step-by-step booking page follows.</p>
           <div class="xcard__tags"><span class="tag">Bootstrap</span><span class="tag">TypeScript</span><span class="tag">HTML/CSS</span></div>
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-bluesky.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/flight-booking-website/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
+      <article class="card proj-card" data-cats="landing food" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/rooted-1-desk.jpg" alt="Rooted Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/rooted-1-mob.jpg" alt="Rooted Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Menu"><img class="gal__img gal__img--desk" src="../assets/projects/shots/rooted-2-desk.jpg" alt="Rooted Menu on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/rooted-2-mob.jpg" alt="Rooted Menu on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Recipe"><img class="gal__img gal__img--desk" src="../assets/projects/shots/rooted-3-desk.jpg" alt="Rooted Recipe on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/rooted-3-mob.jpg" alt="Rooted Recipe on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Menu"></button><button class="gal__dot" aria-label="Recipe"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Rooted</span></h2>
+          <p class="proj-card__sub">Salad bowls landing page</p>
+          <p class="proj-card__desc">rooted. is a salad-bowl landing page: four bowls with prices, a plate carousel you can step through with arrows, thumbnails or a swipe, a bag that adds up the subtotal, and a three-step recipe section.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-rooted.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/rooted-salad-landing-page/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
       <article class="card proj-card" data-cats="landing personal" data-fx data-gallery data-device="desk">
@@ -280,6 +359,21 @@
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-rawafed-school.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Rawafed-School/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
+      <article class="card proj-card" data-cats="food shop" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/pulp-1-desk.jpg" alt="PULP Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/pulp-1-mob.jpg" alt="PULP Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Menu"><img class="gal__img gal__img--desk" src="../assets/projects/shots/pulp-2-desk.jpg" alt="PULP Menu on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/pulp-2-mob.jpg" alt="PULP Menu on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Visit"><img class="gal__img gal__img--desk" src="../assets/projects/shots/pulp-3-desk.jpg" alt="PULP Visit on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/pulp-3-mob.jpg" alt="PULP Visit on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Menu"></button><button class="gal__dot" aria-label="Visit"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>PULP</span></h2>
+          <p class="proj-card__sub">Juice bar with a 3D cup</p>
+          <p class="proj-card__desc">PULP is a juice-bar concept built around a 3D cup on the home page. Four flavours with prices, a menu split into juices and fizz, a process section, and an order basket that sends on WhatsApp.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-pulp.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/pulp-juice-bar/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
       <article class="card proj-card" data-cats="landing shop" data-fx data-gallery data-device="desk">
         <div class="gal">
           <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
@@ -310,6 +404,21 @@
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-forna.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Forna/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
+      <article class="card proj-card" data-cats="shop" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Home"><img class="gal__img gal__img--desk" src="../assets/projects/shots/store-1-desk.jpg" alt="Watch Store Home on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/store-1-mob.jpg" alt="Watch Store Home on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Offers"><img class="gal__img gal__img--desk" src="../assets/projects/shots/store-2-desk.jpg" alt="Watch Store Offers on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/store-2-mob.jpg" alt="Watch Store Offers on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Products"><img class="gal__img gal__img--desk" src="../assets/projects/shots/store-3-desk.jpg" alt="Watch Store Products on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/store-3-mob.jpg" alt="Watch Store Products on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Home"></button><button class="gal__dot" aria-label="Offers"></button><button class="gal__dot" aria-label="Products"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Home</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Watch Store</span></h2>
+          <p class="proj-card__sub">Watch store with a shopping cart</p>
+          <p class="proj-card__desc">A watch store front end: a promo slider, three offer cards with discount badges, eight products with prices and sale prices, and a cart that keeps the item count while you browse.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-watch-store.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/ecommerce-store/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
       <article class="card proj-card" data-cats="landing biz" data-fx data-gallery data-device="desk">
         <div class="gal">
           <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
@@ -323,6 +432,21 @@
           <p class="proj-card__desc">A slow, quiet landing page for a countryside retreat. Cabin photography, three simple day moments and a stay planner for dates and guests set the pace.</p>
           <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
           <div class="proj-card__btns"><a class="btn btn--primary" href="project-mawa.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/Mawa/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+      </article>
+      <article class="card proj-card" data-cats="personal" data-fx data-gallery data-device="desk">
+        <div class="gal">
+          <div class="gal__toggle" role="group" aria-label="Device"><button class="is-on" data-dev="desk">Laptop</button><button data-dev="mob">Phone</button></div>
+          <div class="gal__stage"><span class="gal__count">1 / 3</span><figure class="gal__slide is-on" data-cap="Invitation"><img class="gal__img gal__img--desk" src="../assets/projects/shots/wedding-1-desk.jpg" alt="Wedding Invitation Invitation on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/wedding-1-mob.jpg" alt="Wedding Invitation Invitation on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Details"><img class="gal__img gal__img--desk" src="../assets/projects/shots/wedding-2-desk.jpg" alt="Wedding Invitation Details on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/wedding-2-mob.jpg" alt="Wedding Invitation Details on phone" loading="lazy" /></figure><figure class="gal__slide" data-cap="Story"><img class="gal__img gal__img--desk" src="../assets/projects/shots/wedding-3-desk.jpg" alt="Wedding Invitation Story on laptop" loading="lazy" /><img class="gal__img gal__img--mob" src="../assets/projects/shots/wedding-3-mob.jpg" alt="Wedding Invitation Story on phone" loading="lazy" /></figure></div>
+          <div class="gal__bar"><button class="gal__nav" data-dir="-1" aria-label="Previous page">&larr;</button><div class="gal__dots"><button class="gal__dot is-on" aria-label="Invitation"></button><button class="gal__dot" aria-label="Details"></button><button class="gal__dot" aria-label="Story"></button></div><button class="gal__nav" data-dir="1" aria-label="Next page">&rarr;</button></div>
+          <p class="gal__cap">Invitation</p>
+        </div>
+        <div class="proj-card__body">
+          <h2 class="proj-card__title"><span>Wedding Invitation</span></h2>
+          <p class="proj-card__sub">Wedding e-invitation with a countdown</p>
+          <p class="proj-card__desc">A wedding e-invitation that opens from a sealed card. Inside: the couple's names, a countdown to the day, the details and the dress code, the evening's programme, their story, and an RSVP that sends on WhatsApp.</p>
+          <div class="xcard__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="proj-card__btns"><a class="btn btn--primary" href="project-wedding-invitation.html">View details &rarr;</a><a class="btn btn--outline" href="https://zeinababoutwyla.github.io/wedding-invitation2/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </article>
       <article class="card proj-card" data-cats="landing shop" data-fx data-gallery data-device="desk">
