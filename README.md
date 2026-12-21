@@ -8,6 +8,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaynab-aboutwylah-b71a79314)
 [![Nafezly](https://img.shields.io/badge/Nafezly-My_Published_Works-4158D0?style=for-the-badge)](https://nafezly.com/u/zeinababoutwyla)
 
+
+<img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/satr-1-desk-en.jpg" width="100%" alt="Portfolio home page — hero section">
+
 </div>
 
 ---
